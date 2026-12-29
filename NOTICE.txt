@@ -1,0 +1,7 @@
+CG100 – an unofficial calculator for the browser.
+Not made, endorsed or supported by Casio. "Casio" and "fx-CG100" are trademarks of Casio Computer Co., Ltd.
+
+calc.js contains parts of these projects, under the Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0):
+- TeaVM runtime and class library, by Alexey Andreev and contributors (https://teavm.org)
+- Kotlin standard library, by JetBrains s.r.o. and contributors (https://kotlinlang.org)
